@@ -10,7 +10,7 @@
 - 本次版本直链：https://github.com/Hzx-lab-100/yici/releases/download/v3.4/yici-v3.4.apk
 - 或者到本仓库的 **Releases** 页面下载 `yici-v3.4.apk`（543 MB）
 
-40 秒宣传片（真实界面高清演示，带中文旁白与字幕）也放在这次 Release 里：https://github.com/Hzx-lab-100/yici/releases/download/v3.4/yici-promo-40s.mp4
+48 秒宣传片（真实界面高清演示，带中文旁白与字幕）也放在这次 Release 里：https://github.com/Hzx-lab-100/yici/releases/download/v3.4/yici-promo-48s.mp4
 
 **把下面这句话复制给你的 AI，它就能帮你下载安装：**
 
